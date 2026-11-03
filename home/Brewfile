@@ -1,4 +1,4 @@
-tap "athevon/tokeneater", "https://github.com/AThevon/homebrew-tokeneater", trusted: { casks: ["tokeneater"] }
+tap "athevon/tokeneater", "https://github.com/AThevon/homebrew-tokeneater"
 tap "can1357/tap"
 tap "chang-07/tap", trusted: { casks: ["rascal"] }
 tap "fif7y/tap", trusted: { casks: ["dimble"] }
@@ -77,6 +77,10 @@ brew "watch"
 brew "wget"
 # Coding agent with the IDE wired in
 brew "can1357/tap/omp", trusted: true
+# Agent orchestration platform
+cask "antigravity"
+# AI Coding Agent IDE
+cask "antigravity-ide"
 # Chromium based browser
 cask "arc"
 # Menu bar calendar
@@ -91,9 +95,13 @@ cask "hamed-elfayome/claude-usage/claude-usage-tracker", trusted: true
 cask "coteditor"
 # Server and cloud storage browser
 cask "cyberduck"
+# Create dynamic wallpapers
+cask "equinox"
 # Screen colour temperature controller
 cask "flux-app"
 cask "font-symbols-only-nerd-font"
+# GIT client
+cask "fork"
 # Desktop client for GitHub repositories
 cask "github"
 # Free and open-source media player
@@ -138,14 +146,20 @@ cask "quarto"
 cask "raspberry-pi-imager"
 # Control your tools with a few keystrokes
 cask "raycast"
+# Open source virtual/remote desktop application
+cask "rustdesk"
 # Team communication and collaboration software
 cask "slack"
 # Music streaming service
 cask "spotify"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
+# Monitor your Claude AI usage limits from macOS desktop
+cask "athevon/tokeneater/tokeneater", trusted: true
 # Utility to hide the notch
 cask "topnotch"
+# Web browser focusing on security
+cask "tor-browser"
 # Open-source code editor
 cask "visual-studio-code"
 # Video communication and virtual meeting platform
