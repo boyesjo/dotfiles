@@ -1,3 +1,4 @@
+tap "aqua5230/usage"
 tap "athevon/tokeneater", "https://github.com/AThevon/homebrew-tokeneater"
 tap "can1357/tap"
 tap "chang-07/tap", trusted: { casks: ["rascal"] }
@@ -6,7 +7,9 @@ tap "hamed-elfayome/claude-usage"
 tap "homebrew/core"
 tap "nikitabobko/tap", trusted: { casks: ["aerospace"] }
 tap "pakerwreah/calendr"
+tap "slopus/tap"
 tap "smudge/smudge", trusted: { formulae: ["nightlight"] }
+tap "yetanotherbrowser/tap"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Secure and free password manager for all of your devices
@@ -55,8 +58,6 @@ brew "just"
 brew "neovim"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
-# Sliding, tiling window manager for MacOS
-brew "paneru"
 # Rsync for cloud storage
 brew "rclone"
 # Search tool like grep and The Silver Searcher
@@ -77,20 +78,28 @@ brew "watch"
 brew "wget"
 # Coding agent with the IDE wired in
 brew "can1357/tap/omp", trusted: true
+# Memory training application
+cask "anki"
 # Agent orchestration platform
 cask "antigravity"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # AI Coding Agent IDE
 cask "antigravity-ide"
 # Chromium based browser
 cask "arc"
 # Menu bar calendar
 cask "calendr"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
 cask "claude-code@latest"
 # Native macOS menu bar app for monitoring Claude AI usage limits
 cask "hamed-elfayome/claude-usage/claude-usage-tracker", trusted: true
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
 # Plain-text editor for web pages, program source codes and more
 cask "coteditor"
 # Server and cloud storage browser
@@ -99,11 +108,14 @@ cask "cyberduck"
 cask "equinox"
 # Screen colour temperature controller
 cask "flux-app"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
-# GIT client
+# Git client
 cask "fork"
 # Desktop client for GitHub repositories
 cask "github"
+# Agent-first desktop workspace
+cask "slopus/tap/happy", trusted: true
 # Free and open-source media player
 cask "iina"
 # Terminal emulator as alternative to Apple's Terminal app
@@ -152,6 +164,8 @@ cask "rustdesk"
 cask "slack"
 # Music streaming service
 cask "spotify"
+# Video game digital distribution service
+cask "steam"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
 # Monitor your Claude AI usage limits from macOS desktop
@@ -160,8 +174,12 @@ cask "athevon/tokeneater/tokeneater", trusted: true
 cask "topnotch"
 # Web browser focusing on security
 cask "tor-browser"
+# Menu bar monitor for Claude Code, Codex, and Antigravity quota
+cask "aqua5230/usage/usage", trusted: true
 # Open-source code editor
 cask "visual-studio-code"
+# Gecko based web browser
+cask "zen"
 # Video communication and virtual meeting platform
 cask "zoom"
 # Collect, organise, cite, and share research sources

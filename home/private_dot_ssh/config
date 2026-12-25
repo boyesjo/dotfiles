@@ -32,7 +32,7 @@ Host lumi
 	User sjoboye
 
 Host thinkcentre
-	HostName 192.168.0.24
+	HostName 192.168.8.248
 	User boye
 
 Host dsblab
